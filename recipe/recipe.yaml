@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.59.0"
+  version: "4.60.0"
 
 package:
   name: firecrawl
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/firecrawl/firecrawl-${{ version }}.tar.gz
-  sha256: a53135438705ce69c65098b1967e4c5950f26f2208858206964b7f50446185a3
+  sha256: a1b7b89cafd49c4b02c5734783624a5a2474e071ec3cf40121a22cb4d4673107
 
 build:
   number: 0
